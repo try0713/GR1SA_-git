@@ -81,15 +81,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 665a1667fdf47b447970feab26a20699, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.3
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 665a1667fdf47b447970feab26a20699, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.3
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 665a1667fdf47b447970feab26a20699, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.3
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 665a1667fdf47b447970feab26a20699, type: 3}
       propertyPath: m_LocalPosition.x
@@ -134,7 +134,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 665a1667fdf47b447970feab26a20699, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f40b2f5d432fc9e409c5c7ee9046d880, type: 2}
+      objectReference: {fileID: 2100000, guid: 8f7dada2745afa248bbf3e26cb903a46, type: 2}
     - target: {fileID: 919132149155446097, guid: 665a1667fdf47b447970feab26a20699, type: 3}
       propertyPath: m_Name
       value: Star
